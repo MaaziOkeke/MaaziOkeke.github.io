@@ -7,7 +7,7 @@ export const profile = {
   location: "Chengdu, Sichuan, China",
   linkedin: "https://linkedin.com/in/uzondu-henry-okeke",
   tagline:
-    "Developing safe and uncertainty-aware learning and control methods for renewable-rich power systems — seeking fully funded PhD opportunities beginning in 2027.",
+    "Developing safe and uncertainty-aware learning and control methods for renewable-rich power systems; seeking fully funded PhD opportunities beginning in 2027.",
   profileImage: "./profile.png",
   cvUrl: "./Uzondu_Henry_Okeke_Academic_CV.pdf",
 };
@@ -29,9 +29,9 @@ export const education = [
   {
     degree: "MSc, Electrical Engineering",
     institution: "University of Electronic Science and Technology of China (UESTC), Chengdu, China",
-    year: "Sept 2024 – Expected Jun 2027",
+    year: "Sept 2025 – Expected June 2027",
     details: [
-      "Research focus: safe learning and optimisation for multi-microgrid resynchronisation, frequency-secured restoration and renewable-rich power-system operation.",
+      "MSc thesis: safe learning and optimisation for multi-microgrid resynchronisation combined with frequency-secured restoration, within renewable-rich power-system operation.",
       "GPA: 3.69/4.00; Average score: 83.80/100.",
       "Power System Operation and Control (90.6); Numerical Analysis (88.5); Optimization Methods and Applications (86.0); Stochastic Processes and Applications (79.5); Electricity Market (78.5).",
     ],
@@ -50,18 +50,18 @@ export const education = [
 export const publications = [
   {
     type: "journal",
-    title: "Recovery-Constrained Reserve Qualification and Scheduling for Natural Gas Combined Cycle Plants with Carbon Capture",
+    title: "Post-Combustion Carbon Capture Recovery During Consecutive Reserve Activations in Natural Gas Combined Cycle Plants",
     authors: "Okeke, U. H., et al.",
-    venue: "Electric Power Systems Research",
+    venue: "International Journal of Greenhouse Gas Control (IJGGC)",
     status: "Submitted",
-    manuscriptId: "EPSR-D-26-11633",
+    manuscriptId: "JGGC-D-26-01303",
   },
   {
     type: "journal",
-    title: "Hierarchical Energy Management for Resilient Multi-Microgrid Reconnection: Meta-Reinforcement Learning with Optimized Timing and Aggregated Electric Vehicle Flexibility",
+    title: "Staggered Reconnection of Solar-Assisted Microgrids: Meta-Reinforcement Learning for Battery and Electric Vehicle Dispatch",
     authors: "Okeke, U. H., et al.",
-    venue: "Energy",
-    status: "Submitted",
+    venue: "Renewable Energy",
+    status: "Under Review",
     manuscriptId: "EGY-D-26-26960",
   },
   {
@@ -69,8 +69,16 @@ export const publications = [
     title: "Risk-Aware Active Deferral for Secure Networked-Microgrid Restoration under Renewable Uncertainty",
     authors: "Okeke, U. H., et al.",
     venue: "Sustainable Energy, Grids and Networks",
-    status: "Under Second Review",
+    status: "Under Review",
     manuscriptId: "SEGAN-D-26-05976",
+  },
+  {
+    type: "journal",
+    title: "Expert-Regularised Constrained Reinforcement Learning for PV–Hydrogen Microgrid Dispatch: A Reliability–Curtailment Assessment",
+    authors: "Okeke, U. H., Chukwu, C. D., Lyimo, P., and Chukwunenye, E. S.",
+    venue: "Electrical Engineering (Springer Nature)",
+    status: "Submitted",
+    manuscriptId: "827903b8-0cca-4e6d-9c4e-c48d12f93d1d",
   },
 ];
 
@@ -79,28 +87,28 @@ export const researchExperience = [
     title: "Graduate Researcher – Power Systems & Artificial Intelligence",
     lab: "Low Carbon Intelligent Power and Energy System Key Laboratory of Sichuan Province",
     institution: "UESTC, Chengdu, China",
-    period: "Sept 2024 – Present",
+    period: "Sept 2025 – Present",
     description:
-      "Developing safe and uncertainty-aware learning and control methods for renewable-rich power systems, with emphasis on multi-microgrid resynchronisation, frequency-secured restoration, and physics-informed forecasting.",
+      "The MSc thesis combines meta-reinforcement learning for multi-microgrid resynchronisation with risk-aware restoration under renewable uncertainty. Separate work covers PV–hydrogen dispatch, carbon-capture reserve operation and physics-informed solar forecasting.",
     achievements: [
-      "Developed a two-stage framework combining day-ahead MILP scheduling with communication-free local MAML-SAC control on full AC power flow for multi-microgrid resynchronisation.",
+      "First thesis component: two-stage framework combining day-ahead MILP scheduling with communication-free local MAML-SAC control on full AC power flow for multi-microgrid resynchronisation.",
       "Achieved an 18% reduction in out-of-distribution energy not served relative to standard learned control, reduced peak aggregate reconnection ramp by approximately 65%, and demonstrated transfer to the IEEE 69-bus feeder.",
-      "Formulated risk-aware forecasting for frequency-secured restoration using conditional volatility to convert forecast dispersion into operational reserve and merge decisions.",
+      "Second thesis component: risk-aware forecasting for frequency-secured restoration, using conditional volatility to convert forecast dispersion into operational reserve and merge restoration decisions.",
       "Validated the restoration framework across five training seeds, a 100-event AC security audit and a 192-run converter-control benchmark with complete safety-label agreement.",
-      "Initiating research on reinforcement learning for CCUS process control and optimisation, with emphasis on energy penalty, operational constraints, renewable-responsive operation and digital-twin integration.",
+      "Submitted IJGGC manuscript on post-combustion carbon-capture recovery during consecutive reserve activations in natural gas combined-cycle plants; ongoing work on hybrid model-based and RL control, digital twins and energy-efficiency optimisation.",
     ],
   },
 ];
 
 export const selectedProjects = [
   {
-    title: "Communication-Free Multi-Microgrid Resynchronisation",
+    title: "MSc Thesis Part 1: Communication-Free Multi-Microgrid Resynchronisation",
     description:
       "Designed a hierarchical decision framework in which a day-ahead MILP staggers reconnection targets while local MAML-SAC agents adapt without inter-microgrid communication. Evaluated deployment without test-time gradient updates under changing island durations and network conditions.",
     tags: ["MAML-SAC", "MILP", "AC Power Flow", "IEEE 69-Bus"],
   },
   {
-    title: "Risk-Aware Forecasting for Restoration",
+    title: "MSc Thesis Part 2: Risk-Aware Forecasting for Restoration",
     description:
       "Compared persistence, deterministic and probabilistic forecasting through a fixed restoration pipeline, showing that conditional-dispersion scenarios improve the failed-merge and unserved-energy trade-off. Conducted AC security and converter-control validation.",
     tags: ["Probabilistic Forecasting", "Conditional Volatility", "AC Security"],
@@ -112,10 +120,16 @@ export const selectedProjects = [
     tags: ["CNN-BiLSTM", "Physics-Informed", "Multi-Horizon"],
   },
   {
-    title: "Reinforcement Learning for CCUS",
+    title: "Separate Project: Expert-Regularised PV–Hydrogen Dispatch",
     description:
-      "Developing a research direction that transfers safe and uncertainty-aware control methods from power systems to carbon-capture operation, including hybrid model-based/RL control, digital twins and energy-efficiency optimisation.",
-    tags: ["CCUS", "Digital Twins", "Safe RL", "Energy Optimisation"],
+      "Assessed residual PPO with expert-action regularisation and PI Lagrangian cost feedback. Compared reliability and curtailment across six regularisation coefficients, direct teacher deployment and causal predictive control using paired annual evaluation and energy accounting.",
+    tags: ["Constrained RL", "PPO", "Lagrangian Cost", "PV-Hydrogen"],
+  },
+  {
+    title: "CCUS Reserve Operation and Carbon-Capture Recovery",
+    description:
+      "Submitted manuscript on post-combustion carbon-capture recovery during consecutive reserve activations in natural gas combined-cycle plants, alongside ongoing hybrid model-based and RL control, digital twins and energy-efficiency optimisation.",
+    tags: ["CCUS", "Digital Twins", "Safe RL"],
   },
 ];
 
@@ -203,6 +217,7 @@ export const skills = {
     "Microgrid & Distribution-Network Modelling",
     "Full AC Power Flow",
     "BESS & EV Aggregation",
+    "PV–Hydrogen Dispatch",
     "Restoration & Resynchronisation",
     "Frequency-Security Assessment",
     "Protection & Relay Systems",

@@ -207,16 +207,16 @@ function About() {
                 I am an MSc researcher in Electrical Engineering at the{" "}
                 <strong className="text-slate-900">University of Electronic Science and Technology of China (UESTC)</strong>,
                 developing safe and uncertainty-aware learning and control methods for renewable-rich
-                power systems. My research spans meta-reinforcement learning for multi-microgrid
-                resynchronisation, risk-aware forecasting for frequency-secured restoration, and
-                physics-informed solar-power forecasting.
+                power systems. My MSc thesis combines meta-reinforcement learning for
+                multi-microgrid resynchronisation with risk-aware restoration under renewable
+                uncertainty. Separate work covers PV–hydrogen dispatch, carbon-capture reserve
+                operation and physics-informed solar-power forecasting.
               </p>
               <p>
                 I expect to graduate in <strong className="text-slate-900">June 2027</strong> and am actively seeking{" "}
-                <strong className="text-slate-900">fully funded PhD opportunities</strong> beginning in 2027. I am particularly
-                interested in research groups working on safe reinforcement learning for energy
-                systems, decision-aware forecasting, and the intersection of AI with power-system
-                operation and control.
+                <strong className="text-slate-900">fully funded PhD opportunities</strong> beginning in 2027. I am interested
+                in research groups working on safe reinforcement learning for energy systems,
+                decision-aware forecasting, and the control and operation of power systems.
               </p>
               <p>
                 My work combines mathematical optimisation (MILP)
